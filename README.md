@@ -1,4 +1,4 @@
-# whatever comes to mind dump 
+# Whatever comes to mind dump 
 This is where random thoughts turn into experiments, experiments turn into projects, and sometimes things get a little out of hand.
 
 # What you'll find here
